@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1449c9">
+<title>Un sobre para Denisse</title>
+<meta property="og:title" content="Un sobre para Denisse">
+<meta property="og:description" content="Te llegó correo de Ecuador.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jemix-art.github.io/navidad-denisse/">
+<meta property="og:image" content="https://jemix-art.github.io/navidad-denisse/portada.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un sobre de correo aéreo para Denisse">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 7h28v19H2z' fill='%23eef5ff'/%3E%3Cpath d='M2 7l14 12L30 7z' fill='%231449c9'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="piezas/mesa.webp">
+<link rel="preload" as="image" href="piezas/invierno.webp">
+<link rel="stylesheet" href="estilo.css?v=12">
+<script>document.documentElement.className = 'js cerrado'</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="mano" viewBox="0 0 120 240">
+    <g fill="#f6faff"><path d="M34 118 28 244h64l-6-126z"/><path d="M12 24 22 8l16 4 6 44 34 0 6-34 15-6 11 14-6 88-20 26-52 2-24-30z"/></g>
+    <g fill="currentColor"><path d="M42 126 37 244h46l-5-118z"/><path d="M20 28 25 16l9 3 8 62-18 2z"/><path d="M89 36l8-10 6 9-5 52-17-3z"/><path d="M21 78l79 4-3 40-18 22-36 1-20-26z"/></g>
+    <g fill="var(--dedo)"><path d="M43 66l8-5 8 5 1 30-9 5-9-6z"/><path d="M62 66l8-5 9 6-1 29-8 5-9-6z"/><path d="M22 100l14-9 34 11 1 11-8 5-33-6z"/></g>
+    <path d="M31 196l58 0 3 48H28z" fill="#0a1f5c"/>
+  </symbol>
+  <symbol id="copo" viewBox="-50 -50 100 100"><g id="rama"><path d="M-4 0V-46L0-50 4-46V0zM-4-30l-13-10 2-6L0-34l15-12 2 6L4-30zM-4-16l-10-8 2-5L0-20l12-9 2 5L4-16z"/></g><use href="#rama" transform="rotate(60)"/><use href="#rama" transform="rotate(120)"/><use href="#rama" transform="rotate(180)"/><use href="#rama" transform="rotate(240)"/><use href="#rama" transform="rotate(300)"/></symbol>
+  <symbol id="estrella" viewBox="0 0 100 100"><path d="M50 3 63 36 98 38 71 60 81 95 50 75 19 95 29 60 2 38 37 36z"/></symbol>
+  <symbol id="pua" viewBox="0 0 100 110"><path d="M8 22Q50-8 92 22Q98 58 50 107Q2 58 8 22z"/><path d="M54 24 32 58h15l-5 26 25-36H52z" fill="#f6faff"/></symbol>
+  <symbol id="rayo" viewBox="0 0 80 120"><path d="M50 2 6 66l28-3-12 54 52-72-30 3z"/></symbol>
+  <symbol id="nube" viewBox="0 0 200 84"><path d="M8 78 2 58l14-18 24-2 10-24 30-12 26 14 10 12 24-8 22 14 4 16 22 4 10 18-8 10z"/><path d="M8 78 6 66l40 4 50-6 48 6 50-4-4 14z" fill="#bcd6ff"/></symbol>
+  <symbol id="pata" viewBox="0 0 100 100"><path d="M50 48c14 0 30 18 30 31 0 10-9 13-16 11-5-1-9-3-14-3s-9 2-14 3c-7 2-16-1-16-11 0-13 16-31 30-31z"/><ellipse cx="17" cy="46" rx="9" ry="13" transform="rotate(-25 17 46)"/><ellipse cx="37" cy="24" rx="10" ry="15" transform="rotate(-8 37 24)"/><ellipse cx="63" cy="24" rx="10" ry="15" transform="rotate(8 63 24)"/><ellipse cx="83" cy="46" rx="9" ry="13" transform="rotate(25 83 46)"/></symbol>
+  <symbol id="avioncito" viewBox="0 0 65 45"><path fill="#fff" d="M0 18 65 0 36 45 25 28 21 38 19 24Z"/><path fill="#85b6ff" d="M19 24 65 0 25 28 21 38Z"/><path fill="#376dcc" d="m21 38 10-3-6-7Z"/></symbol>
+</defs></svg>
+<canvas id="nieve" aria-hidden="true"></canvas>
+
+<header class="escena">
+  <div class="cielo" id="cielo" aria-hidden="true"></div>
+  <svg class="viaje" viewBox="0 0 360 540" aria-hidden="true">
+    <path id="ruta" d="M-260 170C-120 60 20 60 70 110C100 142 60 165 45 135C28 98 110 62 170 84C260 118 360 110 620 40M-260 470C-100 380 40 400 120 425S300 470 620 390" stroke-dasharray="5 6" stroke-width="1.6" stroke-linecap="round" fill="none" stroke="#ccedff"/>
+    <g id="nave"><use href="#avioncito" width="65" height="45"/></g>
+  </svg>
+  <h1><span class="solo-lector">Denisse</span><span class="letras" aria-hidden="true"><b>D</b><b>E</b><b>N</b><b>I</b><b>S</b><b>S</b><b>E</b></span></h1>
+  <div class="sobre">
+    <div class="dorso">
+      <div class="fondo"></div>
+      <div class="solapa"></div>
+      <div class="resplandor"></div>
+      <div class="piezas" aria-hidden="true">
+        <i class="z disco"><b></b></i>
+        <i class="z torre"><img src="piezas/torre.webp" alt=""></i>
+        <i class="z virgen"><img src="piezas/virgen.webp" alt=""></i>
+        <i class="z tropa"><img src="piezas/tropa1.webp" alt=""></i>
+        <i class="z perro"><img src="piezas/perro.webp" alt=""></i>
+        <i class="z discos"><img src="piezas/discos.webp" alt=""></i>
+        <i class="z c1"><svg><use href="#copo"/></svg></i>
+        <i class="z c2"><svg><use href="#copo"/></svg></i>
+        <i class="z c3"><svg><use href="#copo"/></svg></i>
+        <i class="z mesa"><img src="piezas/mesa.webp" alt=""></i>
+      </div>
+      <div class="bolsillo"></div>
+      <p class="deseo">¡Feliz Navidad, prima!</p>
+      <a class="baja" href="#frio" aria-label="Seguir bajando"><svg viewBox="0 0 60 60"><path d="M22 6h16v24h14L30 55 8 30h14z"/></svg></a>
+      <i class="sello-copo"><svg><use href="#copo"/></svg></i>
+    </div>
+    <button id="abrir" class="frente" type="button" aria-label="Abrir el sobre para Denisse">
+      <span class="papel-aereo"></span>
+      <span class="de">De Ecuador</span>
+      <span class="para">Para Denisse<br><small>Estados Unidos</small></span>
+      <span class="estampilla"><img src="piezas/perro.webp" alt=""><b>Navidad 2026</b></span>
+      <svg class="matasellos" viewBox="0 0 200 90" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="3"><circle cx="45" cy="45" r="38"/><circle cx="45" cy="45" r="25"/><path d="M88 22q14-9 28 0t28 0 28 0 28 0M88 38q14-9 28 0t28 0 28 0 28 0M88 54q14-9 28 0t28 0 28 0 28 0M88 70q14-9 28 0t28 0 28 0 28 0"/></g></svg>
+      <span class="brillos" id="brillos" aria-hidden="true"></span>
+      <span class="toca">Toca para abrir</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section id="frio" class="frio papel">
+    <div class="guirnalda" aria-hidden="true"></div>
+    <svg class="deco gira" data-v=".08" style="--x:89%;--y:9%;--w:clamp(100px,13vw,190px);--c:#fff" aria-hidden="true"><use href="#copo"/></svg>
+    <svg class="deco gira lenta pc" data-v="-.07" style="--x:43%;--y:12%;--w:84px;--c:#7db3ff" aria-hidden="true"><use href="#copo"/></svg>
+    <svg class="deco gira lenta pc" data-v=".05" style="--x:-4%;--y:76%;--w:170px;--c:#a9cdff" aria-hidden="true"><use href="#copo"/></svg>
+    <div class="texto">
+      <h2>Te mandé nieve</h2>
+      <p>Sé lo mucho que te gusta, así que te mandé un poquito desde acá.</p>
+      <p>Yo hice el primer copo. A ver cómo te sale el tuyo :3</p>
+    </div>
+    <figure class="r foto capas regalo" data-e="lado"><i class="cinta"></i><img src="fotos/arbol.webp" width="900" height="1200" loading="lazy" alt="Denisse de perfil junto al árbol de Navidad, con un regalo"></figure>
+    <div class="taller">
+      <canvas id="hoja" width="560" height="560" aria-hidden="true"></canvas>
+      <div><button id="recortar" class="boton" type="button">Hacer otro copo</button>
+      <p id="dicho-copo" aria-live="polite"></p></div>
+    </div>
+  </section>
+
+  <section id="guitarra" class="guitarra papel">
+    <svg class="deco mece pc" data-v=".09" style="--x:66%;--y:7%;--w:110px;--c:#0a1f5c" aria-hidden="true"><use href="#pua"/></svg>
+    <svg class="deco late pc" data-v="-.06" style="--x:77%;--y:4%;--w:78px;--c:#f4b942" aria-hidden="true"><use href="#rayo"/></svg>
+    <svg class="deco mece pc" data-v=".05" style="--x:84%;--y:10%;--w:130px;--c:#1449c9" aria-hidden="true"><use href="#estrella"/></svg>
+    <svg class="deco late pc" data-v="-.04" style="--x:57%;--y:14%;--w:52px;--c:#fff" aria-hidden="true"><use href="#estrella"/></svg>
+    <div class="texto">
+      <h2>Esta va para ti</h2>
+      <p>Hay canciones que apenas empiezan y ya estoy pensando “esta le gustaría a la Denisse”.</p>
+    </div>
+    <div class="collage">
+      <figure class="r foto farolillos" data-e="pega"><i class="cinta"></i><img src="fotos/luces.webp" width="900" height="1200" loading="lazy" alt="Denisse en un túnel de farolillos de color fucsia"></figure>
+      <figure class="r foto hardrock" data-e="pega"><i class="cinta"></i><img src="fotos/hardrock.webp" width="1185" height="1300" loading="lazy" alt="Denisse sentada bajo un letrero de neón que dice Good Times"></figure>
+      <img class="r vinilos" data-e="lado" src="piezas/discos.webp" width="1002" height="1054" loading="lazy" alt="Denisse de espaldas, con un vinilo de The Doors en la mano">
+    </div>
+    <div class="tarima" id="tarima">
+    <i class="haz" style="--l:8%;--a:-16deg"></i><i class="haz oro" style="--l:30%;--a:12deg;--t:-2s"></i><i class="haz" style="--l:52%;--a:-9deg;--t:-4s"></i><i class="haz oro" style="--l:72%;--a:17deg;--t:-1s"></i><i class="haz" style="--l:92%;--a:-12deg;--t:-3s"></i>
+    <svg class="deco late" style="--x:5%;--y:13%;--w:clamp(34px,5vw,74px);--c:#f4b942" aria-hidden="true"><use href="#rayo"/></svg>
+    <svg class="deco mece" style="--x:86%;--y:11%;--w:clamp(38px,6vw,88px);--c:#2f7bff" aria-hidden="true"><use href="#pua"/></svg>
+    <svg class="deco late pc" style="--x:13%;--y:62%;--w:54px;--c:#7db3ff" aria-hidden="true"><use href="#estrella"/></svg>
+    <svg class="deco mece pc" style="--x:83%;--y:66%;--w:62px;--c:#ffd98a" aria-hidden="true"><use href="#estrella"/></svg>
+    <button id="viola" type="button" aria-label="Tocar la guitarra">
+      <svg viewBox="0 0 760 270" aria-hidden="true">
+        <path d="M290 88 92 2 22 6 4 52l128 82L6 214l16 48 72 4 200-84 350-14 14 14 88-8 10-88-92-10-18 16z" fill="#f6faff"/>
+        <path d="M288 102 90 14 30 18l-12 30 136 86L20 218l10 32 62 4 198-86z" fill="#2f7bff"/>
+        <path d="M262 106 172 66l-24 14 40 54-42 54 26 14 92-38z" fill="#0a1f5c"/>
+        <path d="M282 116l372-6v48l-372-4z" fill="#0d2b7d"/><path d="M660 98l82 8-6 66-78 8-10-22v-48z" fill="#2f7bff"/>
+        <g fill="#cfe4ff"><path d="M196 104h15v60h-15zM236 104h15v60h-15zM164 110h9v48h-9z"/><path d="M340 112h4v45h-4zM392 111h4v46h-4zM441 111h4v46h-4zM487 111h4v46h-4zM530 110h4v47h-4zM570 110h4v47h-4zM607 110h4v47h-4z"/><circle cx="674" cy="106" r="6"/><circle cx="697" cy="108" r="6"/><circle cx="720" cy="110" r="6"/><circle cx="674" cy="170" r="6"/><circle cx="697" cy="168" r="6"/><circle cx="720" cy="166" r="6"/></g>
+        <g class="cuerdas" fill="none" stroke="#fff"></g>
+      </svg>
+      <span id="dicho-viola">Toca las cuerdas</span>
+    </button>
+    <i class="candilejas"></i>
+    </div>
+  </section>
+
+  <section id="imperio" class="imperio papel">
+    <div class="texto">
+      <h2>Hasta con guardaespaldas</h2>
+      <p>Qué linda foto, prima. ¿Cuánto te cobran los dos por cuidarte los girasoles?</p>
+    </div>
+    <button class="teatro" id="teatro" type="button" aria-label="Preguntar quién manda aquí">
+      <i class="cono izq"></i><i class="cono der"></i><i class="halo"></i>
+      <i class="telon izq"></i><i class="telon der"></i><i class="piso"></i>
+      <span class="estrellas" id="estrellas" aria-hidden="true"></span>
+      <span class="r t1" data-e="pop"><img src="piezas/tropa1.webp" width="278" height="804" loading="lazy" alt=""></span>
+      <span class="r t2" data-e="pop"><img src="piezas/tropa2.webp" width="292" height="804" loading="lazy" alt=""></span>
+      <span class="r t3" data-e="pop"><span class="marco"><i class="cinta"></i><img src="fotos/girasoles.webp" width="960" height="1200" loading="lazy" alt="Retrato de Denisse entre girasoles"></span></span>
+      <span class="r t4" data-e="pop"><img src="piezas/perro.webp" width="593" height="551" loading="lazy" alt="Un perrito color canela"></span>
+      <b class="globo" id="globo" aria-live="polite">¿Y quién manda aquí?</b>
+    </button>
+  </section>
+
+  <section id="puesto" class="puesto papel">
+    <div class="guirnalda" aria-hidden="true"></div>
+    <svg class="deco mece pc" data-v=".07" style="--x:76%;--y:7%;--w:110px;--c:#fff" aria-hidden="true"><use href="#estrella"/></svg>
+    <svg class="deco gira pc" data-v="-.05" style="--x:87%;--y:11%;--w:140px;--c:#2f7bff" aria-hidden="true"><use href="#copo"/></svg>
+    <div class="texto">
+      <h2>Por acá se te extraña</h2>
+      <p>Viendo estas fotos me dieron unas ganas de que estés aquí, así sea para salir a dar una vuelta y terminar comiendo algo.</p>
+      <p>De esos planes que uno hace sin pensarlo y después son los que más extraña.</p>
+    </div>
+    <div class="panorama" id="panorama">
+      <img src="piezas/ecuador.webp" width="2000" height="1000" loading="lazy" alt="Panorámica de Ecuador ilustrada en papel recortado de tonos azules">
+      <div class="vida" id="vida" aria-hidden="true">
+        <svg class="nube" style="--y:5%;--w:17%;--s:64s;--t:-14s" viewBox="0 0 200 84"><use href="#nube"/></svg>
+        <svg class="nube" style="--y:15%;--w:11%;--s:88s;--t:-58s" viewBox="0 0 200 84"><use href="#nube"/></svg>
+        <svg class="nube" style="--y:2%;--w:13%;--s:76s;--t:-45s" viewBox="0 0 200 84"><use href="#nube"/></svg>
+        <svg class="cruza" viewBox="0 0 220 60"><path d="M2 48Q80 58 158 36" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="7 7" stroke-linecap="round"/><use href="#avioncito" x="150" y="6" width="65" height="45"/></svg>
+      </div>
+    </div>
+    <div class="postales">
+      <figure class="r foto quito" data-e="pega"><i class="cinta"></i><img src="fotos/quito.webp" width="1300" height="1300" loading="lazy" alt="Denisse con su perrito en brazos, mirando la plaza de San Francisco"></figure>
+      <figure class="r foto cupula" data-e="pega"><i class="cinta"></i><img src="fotos/cupula.webp" width="1200" height="1200" loading="lazy" alt="Denisse junto a la catedral de Cuenca, con sus cúpulas azules"></figure>
+    </div>
+    <div class="correo" id="correo">
+      <h2>Él también te escribió</h2>
+      <div class="huellas r" aria-hidden="true">
+        <svg style="--x:84%;--y:95%;--n:7"><use href="#pata"/></svg>
+        <svg style="--x:98%;--y:86%;--n:6"><use href="#pata"/></svg>
+        <svg style="--x:112%;--y:94%;--n:5"><use href="#pata"/></svg>
+        <svg style="--x:126%;--y:84%;--n:4"><use href="#pata"/></svg>
+        <svg style="--x:140%;--y:91%;--n:3"><use href="#pata"/></svg>
+        <svg style="--x:154%;--y:80%;--n:2"><use href="#pata"/></svg>
+        <svg style="--x:168%;--y:87%;--n:1"><use href="#pata"/></svg>
+        <svg style="--x:182%;--y:76%;--n:0"><use href="#pata"/></svg>
+      </div>
+      <button id="cartero" class="r" data-e="pop" type="button" aria-expanded="false" aria-controls="cartita" aria-label="La cartita que trae tu perrito">
+        <i class="sombra"></i>
+        <span class="brinca"><img src="piezas/cartero.webp" width="1133" height="1388" loading="lazy" alt=""><i class="lucero-sello"></i></span>
+      </button>
+      <button id="pista" type="button" aria-expanded="false" aria-controls="cartita">
+        <svg viewBox="0 0 70 36" aria-hidden="true"><path d="M66 28C50 34 24 31 6 13M8 27 5 12l15 1"/></svg>
+        <span>Abre su cartita</span>
+      </button>
+      <div id="cartita" class="cartita" role="region" aria-label="Cartita del perrito" hidden>
+        <i class="cinta"></i>
+        <i class="sello-pata" aria-hidden="true"><svg><use href="#pata"/></svg></i>
+        <p>Denisse,</p>
+        <p>Acá en Ecuador te extraño un montón. Cuando vuelvas, el primer abrazo es mío. Ya les avisé a todos.</p>
+        <p>P. D. Después del abrazo, ¿vamos a dar una vuelta? <svg class="firma-pata" role="img" aria-label="Firmado con una huella"><use href="#pata"/></svg></p>
+        <button id="cerrar-cartita" type="button" aria-label="Cerrar la cartita"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4 16 16M16 4 4 16"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <section id="once" class="once papel">
+    <div class="ecu fondo-ecu" data-n="44" aria-hidden="true"></div>
+    <div class="texto">
+      <h2>A ver, súbele</h2>
+      <p>¿Hasta dónde crees que llega esto?</p>
+    </div>
+    <div class="amplificador r" data-e="pop">
+      <div class="perilla" aria-hidden="true"><div class="numeros"></div><div class="boton-p"><i></i></div></div>
+      <div class="ecu" data-n="20" aria-hidden="true"></div>
+      <label for="cuanto">Volumen</label>
+      <input id="cuanto" type="range" min="0" max="11" step="1" value="0">
+      <p id="dicho" aria-live="polite">Está en cero.</p>
+    </div>
+  </section>
+
+  <section id="ultima" class="ultima papel">
+    <div class="guirnalda" aria-hidden="true"></div>
+    <div class="carta r" data-e="pega">
+      <i class="cinta"></i><i class="cinta otra"></i>
+      <h2>Una más y nos vamos</h2>
+      <div class="letra">
+        <p>Denisse,</p>
+        <p>me haces falta, prima. A veces pasa alguna tontera y lo primero que pienso es “la Denisse se hubiera muerto de la risa”.</p>
+        <p>Me puse a ver tus fotos para hacerte esto y terminé demorándome más de la cuenta. Me quedé un buen rato viendo esa en la que están los dos asomados a la ventana.</p>
+        <p>De ley ya lo sabes, pero igual te lo quiero decir. Eres bien importante para mí y te quiero un montón.</p>
+        <p>Ojalá pases una linda Navidad. Y cuando nos volvamos a ver, me debes una tarde entera para ponernos al día.</p>
+        <p class="firma">Un abrazote, prima :3</p>
+      </div>
+      <figure class="r foto lago" data-e="lado"><i class="cinta"></i><img src="fotos/lago.webp" width="1200" height="1200" loading="lazy" alt="Un grupo de amigas de espaldas, mirando el lago"></figure>
+    </div>
+    <button type="button" id="gente" aria-label="Animar al público">
+      <i class="haz" style="--l:12%;--a:-14deg"></i><i class="haz oro" style="--l:38%;--a:11deg;--t:-2s"></i><i class="haz oro" style="--l:64%;--a:-10deg;--t:-4s"></i><i class="haz" style="--l:88%;--a:15deg;--t:-1s"></i>
+      <span class="gritos" id="gritos" aria-live="polite">¿Otra?</span>
+      <span class="luceros" id="luceros" aria-hidden="true"></span>
+      <span class="manos" id="manos" aria-hidden="true"></span>
+    </button>
+  </section>
+</main>
+
+<button id="mini" class="mini" type="button" hidden aria-label="Pausar la música"><span></span></button>
+<audio id="cancion" src="noche-de-paz.mp3" loop preload="auto"></audio>
+<script src="app.js?v=12"></script>
+</body>
+</html>
